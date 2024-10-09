@@ -31,8 +31,8 @@ User Story Tasks:
 - Add User Stories
 - Breakdown of task derived from User Stories
 
-## US1 : GitHub set up and initialization
-User Description: Functionality for instructors to create teams and assign students to specific groups.
+## US1 : Functionality for instructors to create teams and assign students to specific groups
+User Description: As a user (instructor), I want to have a dashboard to be able to view and create teams and assign students to teams, such as by importing a csv file with pre-existing groups.
 
 Issue#: UT1.2
 
@@ -40,7 +40,7 @@ Priority: HIGH
 
 Risk: HIGH
 
-Responsible: Charlotte, Ramiro and Jananaa.
+Responsible: All members
 
 User Story Tasks:
 - Create login page.
@@ -48,4 +48,48 @@ User Story Tasks:
 - Create teacher dashboard.
 - Put option to create groups and assign students to them.
 - Add option to create a course roaster by uploading a CSV file.
+
+## US2 : Ensure teams are visible to both stuents and instructors.
+User Description: As a user (student), I want to have a dashboard that shows all the teams so that i can view teams and selected my own team.
+
+Issue#: UT1.3
+
+Priority: HIGH
+
+Risk: HIGH
+
+Responsible: All members
+
+User Story Tasks:
+- Same layout as teacher page but no option to create teams or change them.
+
+## DB : Database Creation
+User Description: As a stakeholder, I want my website to connect to a functional data base that allow transmission of data between the local device and the cloud.
+
+Issue#: DB.1
+
+Priority: HIGH
+
+Risk: HIGH
+
+Responsible: All members
+
+User Story Tasks:
+- Research and Implement XAMPP.
+- Create connect file to the cloud.
+- Create file that allow recognition between local and cloud variables.
+
+## DB : Database Testing
+User Description: As a stakeholder, I want my database to be fully functional. I want frequent and percise testing everytimes changes are made to the system.
+
+Issue#: DB.2
+
+Priority: MED
+
+Risk: LOW
+
+Responsible: All members
+
+User Story Tasks:
+- Same layout as teacher page but no option to create teams or change them.
 
