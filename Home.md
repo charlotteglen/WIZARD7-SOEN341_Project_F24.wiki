@@ -11,6 +11,17 @@
 * Set our own deadline
 * Ask TA about prefix, priority
 
+* * * * *
+
+[Sprint 2: Sprint Plan](https://docs.google.com/spreadsheets/d/14Ib4LqUrFI_D7PqkPPk2KtIVeG2SAouaYNSUkkid-yE/edit?gid=845964752#gid=845964752)
+
+<br>Sprint 2 goals:
+* Update user interface
+* Allow instructor to upload course roster
+* Allow students to select members of their own team for evaluation
+* Provide 5-point scales for students to rate team members on different dimensions
+* * * * * *
+
 | Story ID  | Issue # | User Story Title  | User Story Task | Due Date  | Associated Tasks/Task Description | Priority (Low,Medium,High)| Risk(Low,Medium,High | Responsible |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | ST  | ST  | GitHub setup and initialization  |  I want to create a GitHub project for the group with all the basic setups already completed. This will be the main interface that our group will use to build and test the project.  | 15 Sept 2024  |<br>- Make readME file </br> <br>- make directories for each sprint </br><br>- each directory has meeting minutes file </br><br>- each directory has member contribution file </br> | MED  | MED  | All members |
